@@ -1,5 +1,5 @@
 <?php 
-
+require_once "auth.php";
 $id=isset($_GET['id']) ? $_GET['id'] : null;
 
 // echo $id;

@@ -1,4 +1,5 @@
 <?php 
+require_once "auth.php";
 
 if(isset($_POST['submit'])){
     $id=isset($_POST['id']) ? trim($_POST['id']) : null;

@@ -1,5 +1,5 @@
 <?php 
-    session_start();
+    require_once "auth.php";
     require_once('koneksi.php');
 
     $sql='select * from anggota';
@@ -30,8 +30,12 @@
     </style>
 </head>
 <body>
+    <h1>Selamat datang <?= $_SESSION['username'] ?></h1>
     <h1>Data Anggota Perpustakaan</h1>
-    <button><a href="form_anggota.php">Tambah Data</a></button>
+    <div class="action" style="display: flex; gap: 20px;">
+        <button><a href="form_anggota.php">Tambah Data</a></button>
+        <button><a href="logout.php" onclick="return confirm('Yakin mau logout?')">Logout</a></button>
+    </div>
     <br><br>
 
     <?php if($status=="sukses"){?>

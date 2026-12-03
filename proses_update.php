@@ -1,5 +1,5 @@
 <?php
-session_start();
+require_once "auth.php";
 
 if(isset($_POST['submit'])){
     // 1. Ambil data dan bersihkan spasi di awal/akhir
